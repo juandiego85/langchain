@@ -8,10 +8,10 @@ langchain-groq
 python-dotenv
 langchain-google-genai
 langchain_tavily
-
+beautifulsoup4
 langchain-mcp-adapters
 mcp
-
+pandas
 pypdf
 pymupdf
 sentence-transformers
