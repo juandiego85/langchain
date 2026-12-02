@@ -24,3 +24,6 @@ openai
 deepagents
 ipykernel
 tavily-python
+fastapi
+litellm
+langchain-litellm
